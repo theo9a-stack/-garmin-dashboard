@@ -6179,36 +6179,47 @@
   },
   {
     "date": "2026-11-30",
-    "resting_hr": null,
+    "resting_hr": 44,
     "hrv_avg_ms": null,
     "hrv_status": null,
-    "sleep_score": null,
-    "sleep_duration_h": 0.0,
-    "sleep_deep_min": 0,
-    "sleep_light_min": 0,
-    "sleep_rem_min": 0,
-    "sleep_awake_min": 0,
-    "body_battery_wake": null,
-    "body_battery_high": null,
-    "body_battery_low": null,
-    "body_battery_current": null,
-    "steps": null,
-    "stress_avg": null,
-    "calories_total": null,
-    "calories_active": null,
-    "intensity_minutes_moderate": null,
-    "intensity_minutes_vigorous": null,
-    "activities": [],
+    "sleep_score": 76,
+    "sleep_duration_h": 6.8,
+    "sleep_deep_min": 85,
+    "sleep_light_min": 265,
+    "sleep_rem_min": 58,
+    "sleep_awake_min": 6,
+    "body_battery_wake": 37,
+    "body_battery_high": 95,
+    "body_battery_low": 29,
+    "body_battery_current": 29,
+    "steps": 8124,
+    "stress_avg": 32,
+    "calories_total": 1935.0,
+    "calories_active": 492.0,
+    "intensity_minutes_moderate": 9,
+    "intensity_minutes_vigorous": 22,
+    "activities": [
+      {
+        "name": "4x4",
+        "type": "running",
+        "duration_min": 25.4,
+        "avg_hr": 145.0
+      }
+    ],
     "recovery": {
-      "score": null,
-      "band": "no data",
-      "components_used": []
+      "score": 82,
+      "band": "primed",
+      "components_used": [
+        "battery",
+        "rhr",
+        "sleep"
+      ]
     },
     "load": {
-      "daily_trimp": 0.0,
-      "acute_7d": 6.3,
-      "chronic_28d": 23.3,
-      "acwr": 0.27,
+      "daily_trimp": 42.4,
+      "acute_7d": 12.3,
+      "chronic_28d": 24.8,
+      "acwr": 0.5,
       "band": "undertraining"
     }
   }
